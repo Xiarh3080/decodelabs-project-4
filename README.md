@@ -249,6 +249,7 @@ screenshots/
 
 <img width="395" height="140" alt="image" src="https://github.com/user-attachments/assets/7255dd76-9b7a-4a6c-96f8-eda14c595cc7" />
 
+
 └── mobile-view.png
 <img width="720" height="1600" alt="WhatsApp Image 2026-08-03 at 5 49 16 PM" src="https://github.com/user-attachments/assets/84798370-6b82-4555-a0ad-cc16028c1d7a" />
 
