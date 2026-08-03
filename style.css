@@ -1,0 +1,860 @@
+/* ==========================================
+   EMPLOYEE REGISTRATION PORTAL
+   Project 4 - Form Design & Validation
+   DecodeLabs Frontend Internship
+========================================== */
+
+/* ==========================================
+   GOOGLE FONT
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================================
+   CSS VARIABLES
+========================================== */
+
+:root{
+
+    --primary:#2563eb;
+    --secondary:#1d4ed8;
+    --success:#16a34a;
+    --danger:#dc2626;
+
+    --dark:#1e293b;
+    --gray:#64748b;
+    --light:#f8fafc;
+    --white:#ffffff;
+
+    --shadow:0 10px 30px rgba(0,0,0,.12);
+
+    --radius:18px;
+
+    --transition:.35s ease;
+
+}
+
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:var(--light);
+
+    color:var(--dark);
+
+    line-height:1.7;
+
+    overflow-x:hidden;
+
+}
+
+/* ==========================================
+   REUSABLE CLASSES
+========================================== */
+
+.container{
+
+    width:90%;
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+.section{
+
+    padding:90px 0;
+
+}
+
+.section-title{
+
+    text-align:center;
+
+    font-size:2.5rem;
+
+    margin-bottom:15px;
+
+}
+
+.section-subtitle{
+
+    text-align:center;
+
+    color:var(--gray);
+
+    margin-bottom:50px;
+
+}
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+/* ==========================================
+   NAVBAR
+========================================== */
+
+header{
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+}
+
+.navbar{
+
+    background:rgba(255,255,255,.95);
+
+    backdrop-filter:blur(12px);
+
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+
+}
+
+.navbar .container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    height:80px;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.logo i{
+
+    font-size:2rem;
+
+    color:var(--primary);
+
+}
+
+.logo h2{
+
+    color:var(--primary);
+
+}
+
+.nav-links{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:35px;
+
+}
+
+.nav-links a{
+
+    text-decoration:none;
+
+    color:var(--dark);
+
+    font-weight:500;
+
+    position:relative;
+
+    transition:var(--transition);
+
+}
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-5px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--primary);
+
+    transition:var(--transition);
+
+}
+
+.nav-links a:hover{
+
+    color:var(--primary);
+
+}
+
+.nav-links a:hover::after{
+
+    width:100%;
+
+}
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.hero{
+
+    min-height:90vh;
+
+    display:flex;
+
+    align-items:center;
+
+    background:
+    linear-gradient(rgba(0,0,0,.45),
+    rgba(0,0,0,.45)),
+    url("images/hero.png");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+.hero-container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:60px;
+
+}
+
+.hero-text{
+
+    flex:1;
+
+    color:white;
+
+}
+
+.hero-text h1{
+
+    font-size:3.5rem;
+
+    line-height:1.2;
+
+    margin-bottom:25px;
+
+}
+
+.hero-text p{
+
+    font-size:1.1rem;
+
+    margin-bottom:35px;
+
+}
+
+.hero-image{
+
+    flex:1;
+
+    text-align:center;
+
+}
+
+.hero-image img{
+
+    width:100%;
+
+    max-width:500px;
+
+    animation:float 4s ease-in-out infinite;
+
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.btn{
+
+    display:inline-block;
+
+    padding:15px 35px;
+
+    background:white;
+
+    color:var(--primary);
+
+    border:none;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:var(--transition);
+
+}
+
+.btn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:var(--shadow);
+
+}
+
+/* ==========================================
+   REGISTRATION SECTION
+========================================== */
+
+.registration{
+
+    background:#f1f5f9;
+
+}
+
+#registrationForm{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:50px;
+
+    box-shadow:var(--shadow);
+
+}
+
+/* ==========================================
+   ANIMATION
+========================================== */
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-18px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================================
+   CUSTOM SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#e2e8f0;
+
+}
+/* ==========================================
+   FORM SECTIONS
+========================================== */
+
+.form-section{
+
+    margin-bottom:45px;
+
+    padding-bottom:25px;
+
+    border-bottom:1px solid #e5e7eb;
+
+}
+
+.form-section:last-child{
+
+    border-bottom:none;
+
+}
+
+.form-section h3{
+
+    margin-bottom:30px;
+
+    color:var(--primary);
+
+    font-size:1.5rem;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+/* ==========================================
+   FORM GRID
+========================================== */
+
+.form-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:25px;
+
+}
+
+/* ==========================================
+   INPUT GROUP
+========================================== */
+
+.input-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.input-group label{
+
+    font-weight:600;
+
+    margin-bottom:8px;
+
+    color:var(--dark);
+
+}
+
+.input-group label span{
+
+    color:var(--danger);
+
+}
+
+.input-group input,
+
+.input-group select,
+
+.input-group textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    font-size:1rem;
+
+    border:2px solid #d1d5db;
+
+    border-radius:12px;
+
+    outline:none;
+
+    font-family:'Poppins',sans-serif;
+
+    transition:var(--transition);
+
+    background:#fff;
+
+}
+
+.input-group input:focus,
+
+.input-group select:focus,
+
+.input-group textarea:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 10px rgba(37,99,235,.15);
+
+}
+
+/* ==========================================
+   ERROR MESSAGE
+========================================== */
+
+.error{
+
+    color:var(--danger);
+
+    font-size:.9rem;
+
+    margin-top:6px;
+
+    min-height:20px;
+
+}
+
+/* ==========================================
+   PASSWORD STRENGTH
+========================================== */
+
+.password-strength{
+
+    width:100%;
+
+    height:10px;
+
+    background:#e5e7eb;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin-top:20px;
+
+}
+
+#strengthBar{
+
+    width:0;
+
+    height:100%;
+
+    background:var(--danger);
+
+    transition:.4s ease;
+
+}
+
+#strengthText{
+
+    margin-top:10px;
+
+    font-weight:600;
+
+    color:var(--gray);
+
+}
+
+/* ==========================================
+   FILE INPUT
+========================================== */
+
+input[type="file"]{
+
+    padding:12px;
+
+    background:#f8fafc;
+
+    cursor:pointer;
+
+}
+
+/* ==========================================
+   TERMS
+========================================== */
+
+.terms-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin:30px 0 10px;
+
+}
+
+.terms-box input{
+
+    width:18px;
+
+    height:18px;
+
+    cursor:pointer;
+
+}
+
+.terms-box label{
+
+    cursor:pointer;
+
+    font-weight:500;
+
+}
+
+/* ==========================================
+   BUTTON GROUP
+========================================== */
+
+.button-group{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin-top:35px;
+
+    flex-wrap:wrap;
+
+}
+
+.button-group .btn{
+
+    min-width:180px;
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+.button-group .btn:hover{
+
+    background:var(--secondary);
+
+}
+
+.reset-btn{
+
+    background:var(--danger)!important;
+
+}
+
+.reset-btn:hover{
+
+    background:#b91c1c!important;
+
+}
+
+/* ==========================================
+   SUCCESS MESSAGE
+========================================== */
+
+#successMessage{
+
+    text-align:center;
+
+    margin-top:30px;
+
+    font-size:1.1rem;
+
+    font-weight:600;
+
+    color:var(--success);
+
+}
+
+/* ==========================================
+   CONTACT SECTION
+========================================== */
+
+.contact{
+
+    background:#ffffff;
+
+    text-align:center;
+
+}
+
+.contact p{
+
+    margin:10px 0;
+
+    font-size:1.1rem;
+
+    color:var(--gray);
+
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.footer{
+
+    background:var(--dark);
+
+    color:white;
+
+    text-align:center;
+
+    padding:35px 20px;
+
+}
+
+.footer strong{
+
+    color:#60a5fa;
+
+}
+
+/* ==========================================
+   INPUT VALIDATION COLORS
+========================================== */
+
+.valid{
+
+    border-color:var(--success)!important;
+
+}
+
+.invalid{
+
+    border-color:var(--danger)!important;
+
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media(max-width:992px){
+
+    .hero-container{
+
+        flex-direction:column-reverse;
+
+        text-align:center;
+
+    }
+
+    .hero-text h1{
+
+        font-size:2.8rem;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .navbar .container{
+
+        flex-direction:column;
+
+        height:auto;
+
+        padding:20px 0;
+
+    }
+
+    .nav-links{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:18px;
+
+    }
+
+    #registrationForm{
+
+        padding:30px;
+
+    }
+
+    .form-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .button-group{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .button-group .btn{
+
+        width:100%;
+
+        max-width:300px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .hero-text h1{
+
+        font-size:2.2rem;
+
+    }
+
+    .section-title{
+
+        font-size:2rem;
+
+    }
+
+    #registrationForm{
+
+        padding:20px;
+
+    }
+
+}

@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Employee Registration Portal</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="container">
+
+            <div class="logo">
+
+                <i class="fa-solid fa-user-shield"></i>
+
+                <h2>Employee Portal</h2>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#register">Register</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="container hero-container">
+
+        <div class="hero-text">
+
+            <h1>
+
+                Employee Registration Portal
+
+            </h1>
+
+            <p>
+
+                This project demonstrates professional
+                form design and client-side validation
+                using HTML5, CSS3, and JavaScript.
+
+            </p>
+
+            <a href="#register" class="btn">
+
+                Register Now
+
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="images/hero.jpg"
+                 alt="Registration">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= REGISTRATION ================= -->
+
+<section class="registration section"
+         id="register">
+
+    <div class="container">
+
+        <h2 class="section-title">
+
+            Employee Registration Form
+
+        </h2>
+
+        <p class="section-subtitle">
+
+            Fill in the required details below.
+
+        </p>
+
+        <form id="registrationForm"
+              novalidate>
+
+            <!--================ PERSONAL INFORMATION ================-->
+
+            <div class="form-section">
+
+                <h3>
+
+                    <i class="fa-solid fa-user"></i>
+
+                    Personal Information
+
+                </h3>
+
+                <div class="form-grid">
+
+                    <!-- Full Name -->
+
+                    <div class="input-group">
+
+                        <label for="fullName">
+
+                            Full Name <span>*</span>
+
+                        </label>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            placeholder="Enter your full name">
+
+                        <small class="error" id="nameError"></small>
+
+                    </div>
+
+                    <!-- Username -->
+
+                    <div class="input-group">
+
+                        <label for="username">
+
+                            Username <span>*</span>
+
+                        </label>
+
+                        <input
+                            type="text"
+                            id="username"
+                            placeholder="Choose a username">
+
+                        <small class="error" id="usernameError"></small>
+
+                    </div>
+
+                    <!-- Email -->
+
+                    <div class="input-group">
+
+                        <label for="email">
+
+                            Email Address <span>*</span>
+
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="example@email.com">
+
+                        <small class="error" id="emailError"></small>
+
+                    </div>
+
+                    <!-- Phone -->
+
+                    <div class="input-group">
+
+                        <label for="phone">
+
+                            Phone Number <span>*</span>
+
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="+92 300 1234567">
+
+                        <small class="error" id="phoneError"></small>
+
+                    </div>
+
+                    <!-- Date of Birth -->
+
+                    <div class="input-group">
+
+                        <label for="dob">
+
+                            Date of Birth <span>*</span>
+
+                        </label>
+
+                        <input
+                            type="date"
+                            id="dob">
+
+                        <small class="error" id="dobError"></small>
+
+                    </div>
+
+                    <!-- Gender -->
+
+                    <div class="input-group">
+
+                        <label for="gender">
+
+                            Gender <span>*</span>
+
+                        </label>
+
+                        <select id="gender">
+
+                            <option value="">
+
+                                Select Gender
+
+                            </option>
+
+                            <option value="Male">
+
+                                Male
+
+                            </option>
+
+                            <option value="Female">
+
+                                Female
+
+                            </option>
+
+                            <option value="Other">
+
+                                Other
+
+                            </option>
+
+                        </select>
+
+                        <small class="error" id="genderError"></small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!--================ ADDRESS INFORMATION ================-->
+
+            <div class="form-section">
+
+                <h3>
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Address Information
+
+                </h3>
+
+                <div class="form-grid">
+
+                    <!-- Country -->
+
+                    <div class="input-group">
+
+                        <label for="country">
+
+                            Country <span>*</span>
+
+                        </label>
+
+                        <select id="country">
+
+                            <option value="">Select Country</option>
+
+                            <option>Pakistan</option>
+
+                            <option>India</option>
+
+                            <option>Bangladesh</option>
+
+                            <option>United Arab Emirates</option>
+
+                            <option>Saudi Arabia</option>
+
+                            <option>Other</option>
+
+                        </select>
+
+                        <small class="error" id="countryError"></small>
+
+                    </div>
+
+                    <!-- City -->
+
+                    <div class="input-group">
+
+                        <label for="city">
+
+                            City <span>*</span>
+
+                        </label>
+
+                        <input
+                            type="text"
+                            id="city"
+                            placeholder="Enter your city">
+
+                        <small class="error" id="cityError"></small>
+
+                    </div>
+
+                    <!-- Postal Code -->
+
+                    <div class="input-group">
+
+                        <label for="postalCode">
+
+                            Postal Code <span>*</span>
+
+                        </label>
+
+                        <input
+                            type="text"
+                            id="postalCode"
+                            placeholder="Enter postal code">
+
+                        <small class="error" id="postalError"></small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!--================ ACCOUNT INFORMATION ================-->
+
+            <div class="form-section">
+
+                <h3>
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    Account Information
+
+                </h3>
+
+                <div class="form-grid">
+
+                    <!-- Password -->
+
+                    <div class="input-group">
+
+                        <label for="password">
+
+                            Password <span>*</span>
+
+                        </label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Create a password">
+
+                        <small class="error" id="passwordError"></small>
+
+                    </div>
+
+                    <!-- Confirm Password -->
+
+                    <div class="input-group">
+
+                        <label for="confirmPassword">
+
+                            Confirm Password <span>*</span>
+
+                        </label>
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm your password">
+
+                        <small class="error" id="confirmPasswordError"></small>
+
+                    </div>
+
+                </div>
+
+                <!-- Password Strength -->
+
+                <div class="password-strength">
+
+                    <div id="strengthBar"></div>
+
+                </div>
+
+                <p id="strengthText"></p>
+
+            </div>
+
+            <!--================ PROFILE PICTURE ================-->
+
+            <div class="form-section">
+
+                <h3>
+
+                    <i class="fa-solid fa-image"></i>
+
+                    Profile Picture
+
+                </h3>
+
+                <div class="input-group">
+
+                    <label for="profilePic">
+
+                        Upload Profile Picture
+
+                    </label>
+
+                    <input
+                        type="file"
+                        id="profilePic"
+                        accept=".jpg,.jpeg,.png">
+
+                    <small class="error" id="imageError"></small>
+
+                </div>
+
+            </div>
+
+            <!--================ TERMS =================-->
+
+            <div class="terms-box">
+
+                <input
+                    type="checkbox"
+                    id="terms">
+
+                <label for="terms">
+
+                    I agree to the Terms & Conditions.
+
+                </label>
+
+            </div>
+
+            <small class="error" id="termsError"></small>
+
+            <!--================ BUTTONS =================-->
+
+            <div class="button-group">
+
+                <button
+                    type="submit"
+                    class="btn">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                    Register
+
+                </button>
+
+                <button
+                    type="reset"
+                    class="btn reset-btn">
+
+                    <i class="fa-solid fa-rotate-left"></i>
+
+                    Reset
+
+                </button>
+
+            </div>
+
+            <!--================ SUCCESS MESSAGE =================-->
+
+            <div id="successMessage"></div>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section class="contact section"
+         id="contact">
+
+    <div class="container">
+
+        <h2 class="section-title">
+
+            Contact Information
+
+        </h2>
+
+        <p>
+
+            Email:
+            support@gmail.com
+
+        </p>
+
+        <p>
+
+            Phone:
+            +92 300 1234567
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <p>
+
+            © 2026 Employee Registration Portal
+
+            <br>
+
+            Developed by
+            <strong>Zia Ur Rahman</strong>
+
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- JavaScript -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
