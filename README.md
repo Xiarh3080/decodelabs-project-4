@@ -244,7 +244,9 @@ screenshots/
 ├── registration-form.png
 <img width="1091" height="1059" alt="image" src="https://github.com/user-attachments/assets/6a151550-0380-445f-8b27-a5bcad0ec739" />
 
+
 ├── validation.png
+
 <img width="395" height="140" alt="image" src="https://github.com/user-attachments/assets/7255dd76-9b7a-4a6c-96f8-eda14c595cc7" />
 
 └── mobile-view.png
