@@ -109,9 +109,7 @@ Project-4-Form-Design-Validation/
 
 └── images/
 
-&nbsp;&nbsp;&nbsp;&nbsp;├── hero.png
-
-&nbsp;&nbsp;&nbsp;&nbsp;└── favicon.ico
+&nbsp;&nbsp;&nbsp;&nbsp;└── hero.png
 
 ---
 
@@ -241,12 +239,16 @@ Example:
 screenshots/
 
 ├── homepage.png
+<img width="1498" height="805" alt="image" src="https://github.com/user-attachments/assets/0135b811-5c08-4b1c-b215-5cbddfc3151c" />
 
 ├── registration-form.png
+<img width="1091" height="1059" alt="image" src="https://github.com/user-attachments/assets/6a151550-0380-445f-8b27-a5bcad0ec739" />
 
 ├── validation.png
+<img width="395" height="140" alt="image" src="https://github.com/user-attachments/assets/7255dd76-9b7a-4a6c-96f8-eda14c595cc7" />
 
 └── mobile-view.png
+<img width="720" height="1600" alt="WhatsApp Image 2026-08-03 at 5 49 16 PM" src="https://github.com/user-attachments/assets/84798370-6b82-4555-a0ad-cc16028c1d7a" />
 
 ---
 
@@ -327,6 +329,7 @@ Frontend Development Intern
 
 **DecodeLabs**
 
+For Live Demo Visit : https://xiarh3080.github.io/decodelabs-project-4/
 ---
 
 # 📄 License
